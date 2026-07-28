@@ -1,0 +1,19 @@
+{
+  "name": "walkmark-highlighter",
+  "displayName": "Walkmark Highlighter",
+  "description": "Paints the code-revision walkthrough inside the editor: the block under discussion, the line being commented on with the comment shown beside it, findings in amber, project-function calls in green. Driven by ~/.walkmark/state.json written by walkmark.py.",
+  "version": "0.2.0",
+  "publisher": "mario-giarda",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {}
+}

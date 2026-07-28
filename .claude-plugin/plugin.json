@@ -1,0 +1,19 @@
+{
+  "name": "code-revision",
+  "displayName": "Code Revision",
+  "version": "3.8.0",
+  "description": "Walk through research code one block at a time: markers and colour highlights inside the file, branching into your own functions, live tests, and a git-aware record of what was confirmed.",
+  "author": {
+    "name": "Mario Giarda"
+  },
+  "license": "MIT",
+  "keywords": [
+    "code-review",
+    "research-code",
+    "walkthrough",
+    "debugging",
+    "reproducibility",
+    "python",
+    "econometrics"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "giarda-skills",
+  "owner": {
+    "name": "Mario Giarda"
+  },
+  "description": "Skills for research code and applied macro work.",
+  "plugins": [
+    {
+      "name": "code-revision",
+      "source": "./",
+      "description": "Interactive, block-by-block code walkthrough that annotates and highlights your file as it goes, branches into the functions your script calls, and remembers what was confirmed."
+    }
+  ]
+}
